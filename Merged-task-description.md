@@ -1,7 +1,7 @@
 To the propose of merging both datasets Helmsted and Leipzig Professor Catalog we execute the following tasks:
 
 To perform this task it was required first to align both ontologies.
-The full property alignment is available (available at https://docs.google.com/spreadsheets/d/1fQ3n50U2yRLyvEBAMbKUHgtBbb6Bk3dSKhDcNS0qv6o/edit?usp=sharing).
+The full property alignment is available at https://docs.google.com/spreadsheets/d/1fQ3n50U2yRLyvEBAMbKUHgtBbb6Bk3dSKhDcNS0qv6o/edit?usp=sharing.
 Ater the alignment, the properties and/or classes with equal names or without alignment were automatically shifted to a new namespace (http://purl.org/pcp-on-web#).
 Therefore, it was required to create the properties/classes without alignment from Helmsted dataset because the ontology was not publicly available accessible. 
 
