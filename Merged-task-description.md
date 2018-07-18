@@ -10,6 +10,7 @@ Few properties and classes were renamed in order to standardize the use of Engli
 ### Properties
 
 | Original  | Renamed |
+| ------------- | ------------- |
 |http://uni-helmstedt.h### ab.de/cph/model/dedicatee    | http://purl.org/pcp-on-web#dedicatedTo     |
 |http://uni-helmstedt.hab.de/cph/model/documentBody | http://purl.org/pcp-on-web#faculty          |
 |http://uni-helmstedt.hab.de/cph/model/gratulant    | http://purl.org/pcp-on-web#well-wisher      |
