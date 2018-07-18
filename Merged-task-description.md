@@ -19,3 +19,9 @@ Few properties and classes were renamed in order to standardize the use of Engli
 |http://uni-helmstedt.hab.de/cph/model/forename_lat | http://purl.org/pcp-on-web#latinForename    |
 |http://uni-helmstedt.hab.de/cph/model/surname_lat  | http://purl.org/pcp-on-web#latinSurname     |
 |http://uni-helmstedt.hab.de/cph/model/hasMatrikel  | http://purl.org/pcp-on-web#hasEnrollment    |
+
+### Classes
+
+| Original  | Renamed |
+| ------------- | ------------- |
+|http://uni-helmstedt.hab.de/cph/model/Course    | http://purl.org/pcp-on-web#Lecture     |
