@@ -11,7 +11,7 @@ The algorithm used was the unsupervised version of "wombat simple."
 
 ## Results
 
-###The configuration with the highest acceptance rate (0.8) had the following result:
+### The configuration with the highest acceptance rate (0.8) had the following result:
 
 <http://aditus.catalogus-professorum.org/lipsiensium/person/heinrichmatthiasheinrichs>	<http://uni-helmstedt.hab.de/cph/person/13084>	0.8164965809277261
 
@@ -30,7 +30,7 @@ helmstedt:13084
 
 As can be seen above, the instance can not refer to the same person as the surname and forename are not the same.
 
-###The configuration with the lowest acceptance rate (0.5) had 1683 instances with acceptance above ~0.5.
+### The configuration with the lowest acceptance rate (0.5) had 1683 instances with acceptance above ~0.5.
 
 Analyzing manually the result, we did not find any instance that could be potentially aligned.
 
