@@ -37,9 +37,14 @@ Analyzing manually the result, we did not find any instance that could be potent
 There was no instance of a person in both data sets that exactly match one another [6].
 
 [1] http://aksw.org/Projects/LIMES.html
+
 [2] https://github.com/pcp-on-web/helmstedt-leipzig-dataset/blob/master/dataset-aligment/spec.xml
+
 [3] https://github.com/pcp-on-web/helmstedt-leipzig-dataset/blob/master/dataset-aligment
+
 [4] https://github.com/pcp-on-web/helmstedt-leipzig-dataset/blob/master/dataset-aligment/professor_catalog_verynear_result.nt
+
 [5] https://github.com/pcp-on-web/helmstedt-leipzig-dataset/blob/master/dataset-aligment/professor_catalog_near_result.nt
+
 [6] https://github.com/pcp-on-web/helmstedt-leipzig-dataset/blob/master/dataset-aligment/professor_catalog_exact_result.nt
 
