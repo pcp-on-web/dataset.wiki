@@ -16,7 +16,7 @@ The algorithm used was the unsupervised version of "wombat simple."
 <http://aditus.catalogus-professorum.org/lipsiensium/person/heinrichmatthiasheinrichs>	<http://uni-helmstedt.hab.de/cph/person/13084>	0.8164965809277261
 
 That means that the instance leipzig:heinrichmatthiasheinrichs match the instance helmstedt:13084 in ~0.81.
-Following, we manually checked the two instances, we see that they both refer to different persons.
+Following, we manually checked the two instances, concluding that they both refer to different persons, see below.
 
 leipzig:heinrichmatthiasheinrichs
 <http://purl.org/pcp-on-web#surname> "Heinrichs"^^<http://www.w3.org/2001/XMLSchema#string> ;
