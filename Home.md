@@ -1,6 +1,6 @@
 The Helmstedt-Leipzig data set is the result of both data set fusion.
 
-The whole dataset is open available through the link https://figshare.com/articles/Leipzig-Helmstedt_data_set/6860096.
+The whole data set is open available through the link https://figshare.com/articles/Leipzig-Helmstedt_data_set/6860096.
 
 You can read more about the data sets fusion and the instance alignment at the following links:
 
