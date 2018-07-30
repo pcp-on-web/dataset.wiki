@@ -34,7 +34,7 @@ As can be seen above, the instance can not refer to the same person as the surna
 
 Analyzing manually the result, we did not find any instance that could be potentially aligned.
 
-There was no instance of a person in both data sets that exactly match one another [6].
+We also tried a full match using acceptance rate '1', but there was no instance of a person in both data sets that exactly match one another [6].
 
 [1] http://aksw.org/Projects/LIMES.html
 
