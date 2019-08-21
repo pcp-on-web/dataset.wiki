@@ -20,10 +20,11 @@ Either Wikidata and DBpedia professor instances contain their respective GND URL
 
 ### Wikidata
 
-`SELECT * WHERE {
+`
+SELECT * WHERE {
     	?s <http://www.wikidata.org/prop/direct/P227> <https://d-nb.info/gnd/118755951>.
 }
-'
+`
 
 
 ### DBpedia
