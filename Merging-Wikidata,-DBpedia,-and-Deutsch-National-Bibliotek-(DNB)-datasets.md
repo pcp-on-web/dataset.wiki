@@ -1,8 +1,10 @@
 Among many information that can be found on the PCP-o-Web dataset, there is the GND information of the professors and different personas available through the [pcp-on-web:gnd](http://purl.org/pcp-on-web/ontology#gnd) property. It can be extracted using the SPARQL query below.
 
-`SELECT ?gnd WHERE {`
-    	`?s <http://purl.org/pcp-on-web/ontology#gnd> ?gnd.`
-`} `
+`
+SELECT ?gnd WHERE {
+    	?s <http://purl.org/pcp-on-web/ontology#gnd> ?gnd.
+} 
+`
 
 ## The GND standardization
 
@@ -18,19 +20,24 @@ Either Wikidata and DBpedia professor instances contain their respective GND URL
 
 ### Wikidata
 
-`SELECT * WHERE {`
-    	`?s <http://www.wikidata.org/prop/direct/P227> <https://d-nb.info/gnd/118755951>.`
-`}`
+`SELECT * WHERE {
+    	?s <http://www.wikidata.org/prop/direct/P227> <https://d-nb.info/gnd/118755951>.
+}
+'
 
 
 ### DBpedia
 
-`SELECT * WHERE   `
-    	`?s <http://www.w3.org/2002/07/owl#sameAs> <https://d-nb.info/gnd/118755951>.`
-`} `
+`
+SELECT * WHERE   
+    	?s <http://www.w3.org/2002/07/owl#sameAs> <https://d-nb.info/gnd/118755951>.
+} 
+`
 
 To perform the extraction from the DNB, Wikidata and DBpedia datasets a lazy-extraction approach was designed. The approach receives a list of GNDs and a SPARQL query template. It performs the instance extraction one by one, therefore lazy-extraction. The aim is to avoid server timeouts and errors by executing simple and fast SPARQL queries. The approach is open-source and is publicly available at https://github.com/pcp-on-web/scholar.extractor.
 
 The Wikidata, DNB, and DBpedia extracted data is publicly available at the HTWK project Github page. There, users can report issues or subscribe to be notified on updates. It is also possible to query it locally using a KBox local endpoint:
 
-`Java -jar KBox -kb “http://purl.org/pcp-on-web/dbpedia,http://purl.org/pcp-on-web/wikidata,http://purl.org/pcp-on-web/gnd” -server`
+`
+Java -jar KBox -kb “http://purl.org/pcp-on-web/dbpedia,http://purl.org/pcp-on-web/wikidata,http://purl.org/pcp-on-web/gnd” -server
+`
