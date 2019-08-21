@@ -40,5 +40,5 @@ To perform the extraction from the DNB, Wikidata and DBpedia datasets a lazy-ext
 The Wikidata, DNB, and DBpedia extracted data is publicly available at the HTWK project Github page. There, users can report issues or subscribe to be notified on updates. It is also possible to query it locally using a KBox local endpoint:
 
 `
-Java -jar KBox -kb “http://purl.org/pcp-on-web/dbpedia,http://purl.org/pcp-on-web/wikidata,http://purl.org/pcp-on-web/gnd” -server
+Java -jar KBox -kb “http://purl.org/pcp-on-web/dbpedia,http://purl.org/pcp-on-web/wikidata,http://purl.org/pcp-on-web/dnb” -server
 `
