@@ -30,7 +30,7 @@ SELECT * WHERE {
 ### DBpedia
 
 `
-SELECT * WHERE   
+SELECT * WHERE   {
     	?s <http://www.w3.org/2002/07/owl#sameAs> <https://d-nb.info/gnd/118755951>.
 } 
 `
